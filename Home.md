@@ -155,7 +155,7 @@ Setup the basics for a Node.js development environment for work using npm packag
 
 #### 4.1  Install `nvm`
     
-    $ curl https://raw.githubusercontent.com/creationix/nvm/v0.15.0/install.sh | bash
+    $ curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.26.1/install.sh | bash
     
     $ git clone https://github.com/creationix/nvm.git ~/.nvm
 
