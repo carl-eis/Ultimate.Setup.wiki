@@ -171,6 +171,9 @@ Setup the basics for a Node.js development environment for work using npm packag
 
 #### 4.4 Install `bower`   
     $ sudo npm install -g bower
+
+#### 4.4.2 Link bower to nodejs
+    $ sudo ln -s /usr/bin/nodejs /usr/bin/node
     $ bower -v
 
 ---
