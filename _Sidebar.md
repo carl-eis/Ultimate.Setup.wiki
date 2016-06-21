@@ -1,4 +1,4 @@
-[Getting Started](Test)
+[Getting Started](Getting Started)
 
 [Getting Started](Test)
 
