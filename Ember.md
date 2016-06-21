@@ -1,4 +1,4 @@
-###6. Install Ember
-###6.1 Install Ember Globally
+###Install Ember
+
     $ sudo npm install -g ember-cli
 
