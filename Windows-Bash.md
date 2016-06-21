@@ -56,3 +56,14 @@ Done!
 Please change the default editor to NANO. Please. Just do it.
 
     $ git config --global core.editor "nano"
+
+###7. Package Management
+Apt-Cyg is to windows as apt-get is to linux. apt-cyg will help you install command line tools and programs compiled specifically for cygwin. Don't understand? Just install it, you'll learn later.
+
+    $ lynx -source rawgit.com/transcode-open/apt-cyg/master/apt-cyg > apt-cyg
+    $ install apt-cyg /bin
+
+Now test it out! This command will install the nano text editor
+
+    $ apt-cyg install nano
+    $ nano
