@@ -1,5 +1,5 @@
-Linux Setup & Guides - CodeLab
+The Ultimate Setup Guide
 ==============================
-Welcome to the CodeLab linux setup guide!
+Welcome to Ultimate Setup!
 
 Check out the sidebar on the right hand side to select your relevant section.
