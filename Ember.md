@@ -13,6 +13,7 @@ First, switch to your working directory:
 Next, create an application with the ember cli:
 
     $ ember new myApplicationName
+    $ cd myApplicationName
 
 While you get started with your new Ember app, you'll want to install these:
 - Boostrap
