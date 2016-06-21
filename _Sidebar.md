@@ -8,9 +8,9 @@ Windows
 
 Web Frameworks
 - [Ember](Ember)
+- [React.js](React)
 - [Ruby on Rails (Linux)](Ruby)
 - [Ruby on Rails (Windows)](https://phaseshiftllc.com/articles/2008/10/02/setting-up-rails-on-windows-with-cygwin.html)
-- [React.js](React)
 
 Troubleshooting
 - [Node.js (linux)](Node Troubleshooting)
