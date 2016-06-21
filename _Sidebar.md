@@ -9,6 +9,7 @@ Windows
 Web Frameworks
 - [Ember](Ember)
 - [Ruby on Rails](Ruby)
+- [React.js](React)
 
 Troubleshooting
 - [Node.js (linux)](Node Troubleshooting)
