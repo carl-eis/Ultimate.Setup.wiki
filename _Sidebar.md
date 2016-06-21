@@ -1,5 +1,6 @@
-[Setting Up Linux](Linux Setup)<br />
-[Setting Up Windows](Windows Setup)<br />
+[Setting Up Linux](Linux Setup)
+
+[Setting Up Windows](Windows Setup)
 
 [Getting Started](Test)
 
