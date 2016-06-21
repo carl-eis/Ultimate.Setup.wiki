@@ -4,7 +4,7 @@ Linux
 
 Windows
 - [Essential Packages](Windows Setup)
-- [Windows Terminal](Windows Bash)
+- [Terminal Setup](Windows Bash)
 
 Web Frameworks
 - Ember
