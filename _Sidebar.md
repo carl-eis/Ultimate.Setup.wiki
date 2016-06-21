@@ -7,7 +7,5 @@ Windows
 - [Terminal Setup](Windows Bash)
 
 Web Frameworks
-- Ember
-- Ruby on Rails
-
-[Getting Started](Test)
+- [Ember](Ember)
+- [Ruby on Rails](Ruby)
