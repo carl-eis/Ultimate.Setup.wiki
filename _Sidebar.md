@@ -1,5 +1,3 @@
-[Getting Started](1. Getting Started)
-
 [Setting Up Linux](Linux Setup)<br />
 [Setting Up Windows](Windows Setup)<br />
 
