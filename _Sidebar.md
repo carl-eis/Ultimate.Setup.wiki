@@ -1,8 +1,8 @@
 [Getting Started](1. Getting Started)
 
-[Getting Started](Test)
+[Setting Up Linux](Linux Setup)
 
-[Getting Started](Test)
+[Setting Up Windows](Windows Setup)
 
 [Getting Started](Test)
 
