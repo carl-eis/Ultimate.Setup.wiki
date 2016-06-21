@@ -13,7 +13,7 @@ This guide will take you through installing
 You can do most other npm related things from git bash.
 
 ###1. Install Git
-Install [Git for Windows](https://git-scm.com/download/win)
+Install [Git for Windows](https://git-scm.com/download/win).
 Make sure you choose "use git only from git bash" in the install. 
 
 ###2. Setting Up Git
