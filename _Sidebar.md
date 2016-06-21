@@ -1,5 +1,4 @@
-[Setting Up Linux](Linux Setup)
-- [Node.js](Node.js - Linux)
+[Setting Up Linux](Linux Setup)<br />- [Node.js](Node.js - Linux)
 
 [Setting Up Windows](Windows Setup)
 
