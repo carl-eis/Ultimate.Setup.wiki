@@ -12,15 +12,15 @@ This guide will take you through installing
 
 You can do most other npm related things from git bash.
 
-###1. Git Gud
+###1. Install Git
 Install [Git for Windows](https://git-scm.com/download/win)
+Make sure you choose "use git only from git bash" in the install. 
 
 ###2. Setting Up Git
-Make sure you choose "use git only from git bash" in the install.  
 
->You can open Git Bash by searching for it in the windows start menu. All the commands prefixed with a $ sign are typed in git bash, and the dollar sign is not typed.
+You can open Git Bash by searching for it in the windows start menu. All the commands prefixed with a $ sign are typed in git bash, and the dollar sign is not typed.
 
-Then, open git bash and type these:
+Open git bash and type these:
 
     $ git config --global user.name "Your name goes here"
     $ git config --global user.email "you@youremailaddress.com"
