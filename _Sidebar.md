@@ -1,6 +1,10 @@
-[Setting Up Linux](Linux Setup)<br />- [Node.js](Node.js - Linux)
+Linux
+- [Terminal Setup](Linux Setup)
+- [Node.js](Node.js - Linux)
 
-[Setting Up Windows](Windows Setup)<br />- [Windows Terminal](Windows Bash)
+Windows
+- [Essential Packages](Windows Setup)
+- [Windows Terminal](Windows Bash)
 
 Web Frameworks
 - Ember
