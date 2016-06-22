@@ -40,6 +40,8 @@ After installing, open git bash and type
     $ nvm install 6.2.2
     $ nvm use 6.2.2
 
+> Note: If these commands do not work, you may need to restart your PC for nvm to be detected.
+
 Version 6.2.2 is the latest version at the time this guide was written. Hooray! You now have node!
 
 ###4. Bower
