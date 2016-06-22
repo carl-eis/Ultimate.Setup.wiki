@@ -32,6 +32,10 @@ Before you install node.js, you'll want to install the windows version of Node V
 
 [Node Version Manager](https://github.com/coreybutler/nvm-windows/releases)
 
+Download the one called "nvm-setup.zip"
+
+Extract to a folder, and run the installer.
+
 After installing, do 
 
     $ nvm install 6.2.2
