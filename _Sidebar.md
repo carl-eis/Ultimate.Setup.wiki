@@ -17,4 +17,4 @@ Troubleshooting
 
 -----
 Other Cool Software
-- Coming soon
+- [Atom Setup](Atom Setup)
