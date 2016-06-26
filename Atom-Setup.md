@@ -6,7 +6,7 @@ These are my instructions to set up atom, as well as the packages you are recomm
 > Note: It's really easy to install atom packages. Open CMD or git bash (not cygwin), and use the apm command.
 
 ### Packages
-    $ apm install atom-minimap
+    $ apm install minimap
     $ apm install linter
     $ apm install linter-eslint
     $ apm install atom-beautify
@@ -29,4 +29,4 @@ These are my instructions to set up atom, as well as the packages you are recomm
 
 ### Full Command
 
-    apm install atom-minimap && apm install linter && apm install linter-eslint && apm install atom-beautify && apm install color-picker && apm install highlight-selected && apm install minimap-highlight-selected && apm install autoclose-html && apm install pigments && apm install merge-conflicts && apm install emmet && apm install file-icons && apm install atom-alignment && apm install language-gitignore && apm install language-handlebars && apm install language-scss
+    apm install minimap && apm install linter && apm install linter-eslint && apm install atom-beautify && apm install color-picker && apm install highlight-selected && apm install minimap-highlight-selected && apm install autoclose-html && apm install pigments && apm install merge-conflicts && apm install emmet && apm install file-icons && apm install atom-alignment && apm install language-gitignore && apm install language-handlebars && apm install language-scss
