@@ -22,11 +22,11 @@ These are my instructions to set up atom, as well as the packages you are recomm
 
 ### Syntax Highlighting
     $ apm install language-gitignore
-    $ apm install language-handlebars
+    $ apm install atom-handlebars
     $ apm install language-scss
 
 ------
 
 ### Full Command
 
-    apm install minimap && apm install linter && apm install linter-eslint && apm install atom-beautify && apm install color-picker && apm install highlight-selected && apm install minimap-highlight-selected && apm install autoclose-html && apm install pigments && apm install merge-conflicts && apm install emmet && apm install file-icons && apm install atom-alignment && apm install language-gitignore && apm install language-handlebars && apm install language-scss
+    apm install minimap && apm install linter && apm install linter-eslint && apm install atom-beautify && apm install color-picker && apm install highlight-selected && apm install minimap-highlight-selected && apm install autoclose-html && apm install pigments && apm install merge-conflicts && apm install emmet && apm install file-icons && apm install atom-alignment && apm install language-gitignore && apm install atom-handlebars && apm install language-scss
