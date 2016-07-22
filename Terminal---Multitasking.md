@@ -17,4 +17,8 @@ up and stash away when you need them. To use tmux,
 - Start the process you want inside the started tmux session
 - Leave/detach the tmux session by typing **Ctrl+B** and then **D**
 
+## Resuming a session
+
+To resume a tmux session, type ```tmux attach```.
+
 For more information, you can check out this [Online Guide](http://askubuntu.com/questions/8653/how-to-keep-processes-running-after-ending-ssh-session).
