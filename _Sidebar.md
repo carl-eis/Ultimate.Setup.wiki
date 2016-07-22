@@ -6,17 +6,24 @@ Windows
 - [Essential Packages](Windows Setup)
 - [Terminal Setup](Windows Bash)
 
+
+
+
 Web Frameworks
 - [Ember](Ember)
 - [React.js](React)
 - [Ruby on Rails (Linux)](Ruby)
 - [Ruby on Rails (Windows)](https://phaseshiftllc.com/articles/2008/10/02/setting-up-rails-on-windows-with-cygwin.html)
 
+Editors
+- [Atom Setup](Atom Setup)
+
 Troubleshooting
 - [Node.js (linux)](Node Troubleshooting)
 
-Terminal Specific
-- [Multitasking](Terminal - Multitasking)
 -----
-Other Cool Software
-- [Atom Setup](Atom Setup)
+
+Terminal Tasks
+- [Multitasking](Terminal - Multitasking)
+
+
