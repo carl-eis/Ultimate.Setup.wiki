@@ -15,6 +15,8 @@ Web Frameworks
 Troubleshooting
 - [Node.js (linux)](Node Troubleshooting)
 
+Terminal Specific
+- [Multitasking](Terminal - Multitasking)
 -----
 Other Cool Software
 - [Atom Setup](Atom Setup)
