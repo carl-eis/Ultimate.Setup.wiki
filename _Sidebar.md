@@ -3,7 +3,7 @@ Linux
 - [Node.js](Node.js - Linux)
 
 Windows
-- [Essential Packages](Windows Setup)
+- [Essential Packages - Git & Node](Windows Setup)
 - [Terminal Setup](Windows Bash)
 - [Powershell Setup](Windows Powershell)
 
