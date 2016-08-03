@@ -3,6 +3,12 @@ Windows Powershell Setup
 Windows Powershell is Microsoft's answer to the bash shell. 
 It's powerful, but isn't as easy to use. Here is the setup procedure.
 
+# Before you start: Execution Policy
+
+Your execution policy will let other scripts run.
+
+    Set-ExecutionPolicy -ExecutionPolicy RemoteSigned
+
 # 1. Install PSGET
 PSGET is like apt-get, it is a package controller that makes it easier to 
 install things into powershell.
@@ -32,9 +38,5 @@ is more difficult.
 
 Now import this xml file into your ConEmu for the best colour scheme!
 
-# 4. Execution Policy
 
-Your execution policy will let other scripts run.
-
-    Set-ExecutionPolicy -ExecutionPolicy RemoteSigned
     
