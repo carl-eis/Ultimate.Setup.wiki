@@ -25,7 +25,7 @@ is more difficult.
 
 # 3.2 Themes
 
-[Color theme](https://gist.github.com/JanJoris/71c9f1361a562f337b855b75d7bbfd28)
+    git clone https://gist.github.com/71c9f1361a562f337b855b75d7bbfd28.git ~/AppData/Roaming/ConEmuSettings/text.xml
 
 # 4. Execution Policy
 
