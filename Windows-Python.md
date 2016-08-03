@@ -5,7 +5,8 @@ Python on Windows
 
 # 2. Get the setup tools
 
-    mkdir ~/Programs/Python && cd ~/Programs/Python
+    mkdir ~/Programs/Python
+    cd ~/Programs/Python
     wget https://bitbucket.org/pypa/setuptools/raw/bootstrap/ez_setup.py
     python ez_setup.py
 
