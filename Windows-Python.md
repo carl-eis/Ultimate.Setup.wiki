@@ -7,7 +7,7 @@ Python on Windows
 
     mkdir ~/Programs/Python
     cd ~/Programs/Python
-    wget https://bitbucket.org/pypa/setuptools/raw/bootstrap/ez_setup.py
+    wget https://bootstrap.pypa.io/ez_setup.py
     python ez_setup.py
 
 # 3. Install Pip
