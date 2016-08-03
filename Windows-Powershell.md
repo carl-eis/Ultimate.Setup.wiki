@@ -26,7 +26,11 @@ is more difficult.
 # 3.2 Themes
 
     cd ~
-    git clone https://gist.github.com/71c9f1361a562f337b855b75d7bbfd28.git AppData/Roaming/ConEmuSettings/
+    git clone https://gist.github.com/f5b2740846863627881f501425616e6d.git AppData/Roaming/ConEmuSettings/
+    cd ~/AppData/Roaming/ConEmuSettings/
+    explorer .
+
+Now import this xml file into your ConEmu for the best colour scheme!
 
 # 4. Execution Policy
 
