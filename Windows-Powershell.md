@@ -1,0 +1,25 @@
+Windows Powershell Setup
+==============
+Windows Powershell is Microsoft's answer to the bash shell. 
+It's powerful, but isn't as easy to use. Here is the setup procedure.
+
+# 1. Install PSGET
+PSGET is like apt-get, it is a package controller that makes it easier to 
+install things into powershell.
+
+    (new-object Net.WebClient).DownloadString("http://psget.net/GetPsGet.ps1") | iex
+
+# 2. Setup GIT Correctly 
+
+You will need to install git again, and give Windows CMD access to the Git command.
+> Alternatively, you can also just set up GIT in your windows path manually, but this
+is more difficult.
+
+# 3. Recommended Packages
+
+    Install-Module pscx
+    Install-Module PSColor
+    Install-Module posh-git
+    Install-Module oh-my-posh
+
+    
