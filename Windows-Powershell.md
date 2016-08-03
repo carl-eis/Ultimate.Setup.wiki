@@ -23,5 +23,8 @@ is more difficult.
     Install-Module oh-my-posh
     Install-Module -ModuleUrl https://github.com/powerline/fonts/archive/master.zip
 
+# 4. Execution Policy
 
+Your execution policy will let other scripts run.
+    Set-ExecutionPolicy -ExecutionPolicy RemoteSigned
     
