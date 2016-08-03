@@ -21,5 +21,7 @@ is more difficult.
     Install-Module PSColor
     Install-Module posh-git
     Install-Module oh-my-posh
+    Install-Module -ModuleUrl https://github.com/powerline/fonts/archive/master.zip
+
 
     
