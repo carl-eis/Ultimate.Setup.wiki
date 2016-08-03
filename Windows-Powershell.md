@@ -15,13 +15,17 @@ You will need to install git again, and give Windows CMD access to the Git comma
 > Alternatively, you can also just set up GIT in your windows path manually, but this
 is more difficult.
 
-# 3. Recommended Packages
+# 3.1 Recommended Packages
 
     Install-Module pscx
     Install-Module PSColor
     Install-Module posh-git
     Install-Module oh-my-posh
     Install-Module -ModuleUrl https://github.com/powerline/fonts/archive/master.zip
+
+# 3.2 Themes
+
+     [Color theme](https://gist.github.com/JanJoris/71c9f1361a562f337b855b75d7bbfd28)
 
 # 4. Execution Policy
 
