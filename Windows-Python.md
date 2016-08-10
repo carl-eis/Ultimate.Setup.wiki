@@ -7,13 +7,19 @@ Python on Windows
 
     mkdir ~/Programs/Python
     cd ~/Programs/Python
-    wget https://bootstrap.pypa.io/ez_setup.py
+
+Then, download [ez_setup.py](https://bootstrap.pypa.io/ez_setup.py) into your current directory.
+After this, use
+
     python ez_setup.py
 
 # 3. Install Pip
 
     cd ~/Programs/Python
-    wget https://bootstrap.pypa.io/get-pip.py
+
+Download [get-pip.py](https://bootstrap.pypa.io/get-pip.py) into your current directory.
+After this, use
+
     python get-pip.py
 
 # 4. Install VirtualEnv
