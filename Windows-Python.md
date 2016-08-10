@@ -7,6 +7,7 @@ Python on Windows
 
     mkdir ~/Programs/Python
     cd ~/Programs/Python
+    explorer .
 
 Then, download [ez_setup.py](https://bootstrap.pypa.io/ez_setup.py) into your current directory.
 After this, use
@@ -16,6 +17,7 @@ After this, use
 # 3. Install Pip
 
     cd ~/Programs/Python
+    explorer .
 
 Download [get-pip.py](https://bootstrap.pypa.io/get-pip.py) into your current directory.
 After this, use
