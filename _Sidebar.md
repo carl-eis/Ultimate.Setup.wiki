@@ -7,6 +7,7 @@ Windows
 - [Terminal Setup](Windows Bash)
 - [Powershell Setup](Windows Powershell)
 - [Python](Windows Python)
+- [Ruby](Windows Ruby)
 
 
 
