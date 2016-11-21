@@ -7,8 +7,6 @@ These are my instructions to set up atom, as well as the packages you are recomm
 
 ### Packages
     $ apm install minimap
-    $ apm install linter
-    $ apm install linter-eslint
     $ apm install atom-beautify
     $ apm install color-picker
     $ apm install highlight-selected
@@ -21,6 +19,8 @@ These are my instructions to set up atom, as well as the packages you are recomm
     $ apm install atom-alignment
     $ apm install tab-control
     $ apm install todo-show
+    $ apm install tool-bar
+    $ apm install git-plus
 
 ### Syntax Highlighting
     $ apm install language-gitignore
@@ -31,4 +31,4 @@ These are my instructions to set up atom, as well as the packages you are recomm
 
 ### Full Command
 
-    apm install minimap && apm install tab-control && apm install todo-show && apm install linter && apm install linter-eslint && apm install atom-beautify && apm install color-picker && apm install highlight-selected && apm install minimap-highlight-selected && apm install autoclose-html && apm install pigments && apm install merge-conflicts && apm install emmet && apm install file-icons && apm install atom-alignment && apm install language-gitignore && apm install atom-handlebars && apm install language-scss
+    apm install minimap && apm install atom-beautify && apm install color-picker && apm install highlight-selected && apm install minimap-highlight-selected && apm install autoclose-html && apm install pigments && apm install merge-conflicts && apm install emmet && apm install file-icons && apm install atom-alignment && apm install tab-control && apm install todo-show && apm install tool-bar && apm install git-plus && apm install language-gitignore && apm install atom-handlebars && apm install language-scss
