@@ -27,6 +27,16 @@ Chocolatey has now been installed, but we want to change some default settings t
 
 That's it! Your chocolatey is now good to go.
 
-### 4. Recommended Packages
+-------
 
-    Coming soon!
+### 4.1 Recommended Packages (Development)
+
+    $ choco install git wget cygwin conemu sublimetext3
+
+### 4.2 Recommended Packages (Utility)
+
+    $ choco install ccleaner windirstat kodi 
+
+### 4.3 Recommended Packages (Gaming)
+
+    $ choco install steam battle.net origin 
