@@ -22,6 +22,11 @@ This will download and install chocolatey for you.
 
 Chocolatey has now been installed, but we want to change some default settings to make it easier for you to install packages.
 
-    $ choco feature enable -n --allowGlobalConfirmation
-    $ choco feature enable -n --allowEmptyChecksums
+    $ choco feature enable -n allowGlobalConfirmation
+    $ choco feature enable -n allowEmptyChecksums
 
+That's it! Your chocolatey is now good to go.
+
+### 4. Recommended Packages
+
+    Coming soon!
