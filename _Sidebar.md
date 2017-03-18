@@ -21,6 +21,7 @@ Web Frameworks
 
 Editors
 - [Atom Setup](Atom-Setup)
+- [Sublime Text 3](Sublime-Setup)
 
 Troubleshooting
 - [Node.js (linux)](Node-Troubleshooting)
