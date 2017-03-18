@@ -1,4 +1,4 @@
-#Setting Up Windows
+# Setting Up Windows
 We usually like to do most of our development on linux, but there are some instances where it will be quicker to run your apps on windows.
 
 This guide will take you through installing 
@@ -12,11 +12,11 @@ This guide will take you through installing
 
 You can do most other npm related things from git bash.
 
-###1. Install Git
+### 1. Install Git
 Install [Git for Windows](https://git-scm.com/download/win).
 Make sure you choose "use git only from git bash" in the install. 
 
-###2. Setting Up Git
+### 2. Setting Up Git
 
 You can open Git Bash by searching for it in the windows start menu. All the commands prefixed with a $ sign are typed in git bash, and the dollar sign is not typed.
 
@@ -27,7 +27,7 @@ Open git bash and type these:
 
 This will tell git who you are committing as.
 
-###3. Node
+### 3. Node
 Before you install node.js, you'll want to install the windows version of Node Version Manager. This will help you switch between different versions of node if you need to do this later.
 
 [Node Version Manager](https://github.com/coreybutler/nvm-windows/releases)
@@ -44,7 +44,7 @@ After installing, **close git bash** and **open it again** to refresh it. After 
 
 Version 6.2.2 is the latest version at the time this guide was written. Hooray! You now have node!
 
-###4. Bower
+### 4. Bower
 Installing bower on windows is simple. 
 
     $ npm install -g bower
