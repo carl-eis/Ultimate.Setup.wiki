@@ -3,11 +3,11 @@ Linux
 - [Node.js](Node.js-Linux)
 
 Windows
-- [Essential Packages](Windows Setup)
-- [Terminal Setup](Windows Bash)
-- [Powershell Setup](Windows Powershell)
-- [Python](Windows Python)
-- [Ruby](Windows Ruby)
+- [Essential Packages](Windows-Setup)
+- [Terminal Setup](Windows-Bash)
+- [Powershell Setup](Windows-Powershell)
+- [Python](Windows-Python)
+- [Ruby](Windows-Ruby)
 
 
 
@@ -22,11 +22,11 @@ Editors
 - [Atom Setup](Atom Setup)
 
 Troubleshooting
-- [Node.js (linux)](Node Troubleshooting)
+- [Node.js (linux)](Node-Troubleshooting)
 
 -----
 
 Terminal Tasks
-- [Multitasking](Terminal - Multitasking)
+- [Multitasking](Terminal-Multitasking)
 
 
