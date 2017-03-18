@@ -31,3 +31,4 @@ import urllib.request,os,hashlib; h = 'df21e130d211cfc94d9b0905775a7c0f' + '1e3d
 - https://github.com/benweier/Themr
 - https://github.com/andresmichel/one-dark-theme
 - https://github.com/erremauro/TwoDark
+- https://github.com/ihodev/a-file-icon
