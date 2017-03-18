@@ -19,7 +19,7 @@ Web Frameworks
 - [Ruby on Rails (Windows)](https://phaseshiftllc.com/articles/2008/10/02/setting-up-rails-on-windows-with-cygwin.html)
 
 Editors
-- [Atom Setup](Atom Setup)
+- [Atom Setup](Atom-Setup)
 
 Troubleshooting
 - [Node.js (linux)](Node-Troubleshooting)
