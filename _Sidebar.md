@@ -1,6 +1,6 @@
 Linux
 - [Terminal Setup](Linux-Setup)
-- [Node.js](Node.js--Linux)
+- [Node.js](Node.js-Linux)
 
 Windows
 - [Essential Packages](Windows Setup)
