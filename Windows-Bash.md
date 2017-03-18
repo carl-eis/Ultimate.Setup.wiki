@@ -1,7 +1,7 @@
-#Windows Bash Configuration
+# Windows Bash Configuration
 We have everything set up on windows. Great! But let's make it look more like linux.
 
-###1. Install [CygWin](https://www.cygwin.com/setup-x86_64.exe)
+### 1. Install [CygWin](https://www.cygwin.com/setup-x86_64.exe)
 CygWin is a linux terminal emulator for windows. It can do way more than git bash.
 Remember to select these specifically:
 - Nano
