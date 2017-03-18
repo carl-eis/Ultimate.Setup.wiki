@@ -6,6 +6,7 @@ Windows
 - [Essential Packages](Windows-Setup)
 - [Terminal Setup](Windows-Bash)
 - [Powershell Setup](Windows-Powershell)
+- [Chocolatey Setup](Windows-Chocolatey)
 - [Python](Windows-Python)
 - [Ruby](Windows-Ruby)
 
