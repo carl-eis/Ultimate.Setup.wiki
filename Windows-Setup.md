@@ -14,7 +14,7 @@ You can do most other npm related things from git bash.
 
 ### 1. Install Git
 Install [Git for Windows](https://git-scm.com/download/win).
-Make sure you choose "use git only from git bash" in the install. 
+Make sure you allow the git command to show up in your Windows Path. This will allow Powershell and other applications to be able to use git commands. ("Use git from CMD")
 
 ### 2. Setting Up Git
 
