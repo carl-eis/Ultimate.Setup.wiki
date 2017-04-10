@@ -7,7 +7,7 @@ It's powerful, but isn't as easy to use. Here is the setup procedure.
 
 # Before you start: Execution Policy
 
-Your execution policy will let other scripts run.
+Your execution policy will let other scripts run. Open an Administrative powershell and run the following command: 
 
     Set-ExecutionPolicy -ExecutionPolicy RemoteSigned
 
@@ -42,5 +42,10 @@ is more difficult.
 
 Now import this xml file into your ConEmu for the best colour scheme!
 
+# 3.3 Fonts
 
-    
+It's worth noting that you'll likely need to set your conEmu font to "Ubuntu Mono for Powerline" for the "Zsh-like" prompt to show up correctly. It contains some extra symbols not included in most windows fonts.
+
+[You can find them here.](https://github.com/powerline/fonts) 
+
+Please note you will need to install the fonts manually, the github readme instructions are written only for linux.
