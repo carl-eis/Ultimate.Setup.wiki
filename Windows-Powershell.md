@@ -3,6 +3,8 @@ Windows Powershell Setup
 Windows Powershell is Microsoft's answer to the bash shell. 
 It's powerful, but isn't as easy to use. Here is the setup procedure.
 
+> Note: All of the below commands are run in Windows Powershell with Administrative Permissions. I recommend following my setup guide for ConEmu and run Powershell within ConEmu for best results.
+
 # Before you start: Execution Policy
 
 Your execution policy will let other scripts run.
@@ -29,7 +31,9 @@ is more difficult.
     Install-Module oh-my-posh
     Install-Module -ModuleUrl https://github.com/powerline/fonts/archive/master.zip
 
-# 3.2 Themes
+# 3.2 Themes (ConEmu)
+
+> Notes: The second command below will glone one of my pre-made colour themes to your AppData directory. Please make sure it will end up in the right place. You're welcome to switch to your own / default conEmu theme as this one is optimised for PowerShell to make it feel more like OhMyZsh.
 
     cd ~
     git clone https://gist.github.com/f5b2740846863627881f501425616e6d.git AppData/Roaming/ConEmuSettings/
