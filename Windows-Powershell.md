@@ -33,7 +33,7 @@ is more difficult.
 
 # 3.2 Themes (ConEmu)
 
-> Notes: The second command below will glone one of my pre-made colour themes to your AppData directory. Please make sure it will end up in the right place. You're welcome to switch to your own / default conEmu theme as this one is optimised for PowerShell to make it feel more like OhMyZsh.
+> Notes: The second command below will clone one of my pre-made colour themes to your AppData directory. Please make sure it will end up in the right place. You're welcome to switch to your own / default conEmu theme as this one is optimised for PowerShell to make it feel more like OhMyZsh.
 
     cd ~
     git clone https://gist.github.com/f5b2740846863627881f501425616e6d.git AppData/Roaming/ConEmuSettings/
