@@ -1,8 +1,23 @@
-###Install Ember
+### Install Ember
 
-    $ sudo npm install -g ember-cli
+	$ npm install -g yarn
+    $ yarn global add ember-cli
 
-###Ember Setup
+
+### Additional steps for windows users
+
+The Ember command line has historically never performed well on windows, but this has been made a little more bearable by Windows 10 support for SymLinks.
+
+First, clone your project (in administrative powershell) and switch to your project root folder.
+Then, run the following commands:
+
+    $ Set-ExecutionPolicy Unrestricted -scope Process
+    $ npm install --save-dev ember-cli-windows-addon
+    $ ember windows
+
+If you have some trouble getting this to work (you shouldn't!) then more information [can be found at the official repo.](https://github.com/felixrieseberg/ember-cli-windows-addon)
+
+### Ember Setup
 
 Ready to create a new Ember application?
 
