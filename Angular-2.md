@@ -16,7 +16,13 @@ Or alternatively, if you don't use yarn (YOU SHOULD!)
 
     $ npm install -g @angular/cli
 
-### 2. Starting a project
+### 2. Configuration
+
+By default, Angular Cli uses npm. We will change this, because yarn is a lot faster.
+
+    $ ng set --global packageManager=yarn
+
+### 3. Starting a project
 
 To create a new project, simply run the following:
 
