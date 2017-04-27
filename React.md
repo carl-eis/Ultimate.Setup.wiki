@@ -3,7 +3,7 @@ React is a front-end javascript framework for manipulating views in real time.
 
 ------
 
-###Before we start
+### Before we start
 You may want to look at some tutorials and usage instances of react.
 
 [React tutorial video](https://www.youtube.com/watch?v=MhkGQAoc7bc)
