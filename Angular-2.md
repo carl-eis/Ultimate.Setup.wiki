@@ -35,10 +35,12 @@ To create a new project, simply run the following:
 SCSS is an improved version of CSS. It is not included in Angular 2 by default, you will have to switch it on. Let's add Bootstrap-sass and switch on scss.
 
     $ yarn add bootstrap-sass
+    $ yarn add node-sass
     $ ng set defaults.styleExt scss
 
 We also need to move our main styles file. Let's put it inside a folder.
 
+    $ mkdir scr/styles/
     $ mv ./src/styles.css ./src/styles/main.scss
 
 Now, open up your `.angular-cli.json` and make the following change in the styles section:
