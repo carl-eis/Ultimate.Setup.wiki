@@ -40,7 +40,7 @@ SCSS is an improved version of CSS. It is not included in Angular 2 by default, 
 
 We also need to move our main styles file. Let's put it inside a folder.
 
-    $ mkdir scr/styles/
+    $ mkdir src/styles/
     $ mv ./src/styles.css ./src/styles/main.scss
 
 Now, open up your `.angular-cli.json` and make the following change in the styles section:
