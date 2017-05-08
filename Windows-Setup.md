@@ -37,16 +37,17 @@ Before you install node.js, you'll want to install the windows version of Node V
 
 After installing, **close git bash** and **open it again** to refresh it. After opening again, type
 
-    $ nvm install 6.2.2
-    $ nvm use 6.2.2
+    $ nvm install 7.10.0
+    $ nvm use 7.10.0
 
 > Note: If these commands do not work, you may need to restart your PC for nvm to be detected.
 
-Version 6.2.2 is the latest version at the time this guide was written. Hooray! You now have node!
+Version 7.10.0 is the latest version at the time this guide was written. Hooray! You now have node!
 
-### 4. Bower
-Installing bower on windows is simple. 
+### 4. Bower, Yarn
+Installing bower and yarn on windows is simple. 
 
     $ npm install -g bower
+    $ npm install -g yarn
 
 That's it!
