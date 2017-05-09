@@ -1,16 +1,7 @@
 # Setting Up Windows
 We usually like to do most of our development on linux, but there are some instances where it will be quicker to run your apps on windows.
 
-This guide will take you through installing 
-- chocolatey
-- git
-- node.js
-- Sublime Text 3
-- Node package manager
-- Bower 
-- Grunt
-
-You can do most other npm related things from git bash.
+This guide will take you through installing the things you'll need to get started.
 
 ### 1. Install Git
 Install [Git for Windows](https://git-scm.com/download/win).
@@ -51,3 +42,9 @@ Installing bower and yarn on windows is simple.
     $ npm install -g yarn
 
 That's it!
+
+========================
+
+###  [5. Bonus - Install Chocolatey](Windows-Chocolatey)
+
+Follow the above link for an easier installation.
