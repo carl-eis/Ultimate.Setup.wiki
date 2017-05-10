@@ -38,7 +38,7 @@ Antigen is a wrapper for OhMyZsh, a prompt theming tool. We will make your promp
     $ curl -L git.io/antigen > antigen.zsh
     $ source antigen.zsh
     $ rm -rf ~/.zshrc
-    $ wget https://raw.githubusercontent.com/carl-eis/Ultimate.Setup/master/resources/.zshrc ~/.zshrc
+    $ wget https://git.io/v9XUp ~/.zshrc
     $ source ~/.zshrc
 
 > Note: If you get ANY errors, try `apt-cyg install git` first - this should install the cygwin version of git, then run these commands again. Remember to `apt-cyg remove git` when you are done with this setup guide, to revert to using the windows version of git.
