@@ -11,7 +11,6 @@ Remember to select these specifically:
 - Wget
 
 
-
 ### 2. Install [ConEmu](https://www.fosshub.com/ConEmu.html/ConEmuSetup.170402.exe)
 Use CygWin as the default shell. We will change this later.
 
@@ -25,24 +24,28 @@ Now test it out! This command will install the nano text editor
     $ apt-cyg install nano
     $ nano
 
-### 4. Install OhMyZsh
-    
-    $ curl -L http://install.ohmyz.sh | sh
+### 4. Install Antigen
 
-You should be able to start zsh by typing
+Antigen is a wrapper for OhMyZsh, a prompt theming tool. We will make your prompt look really nice.
 
-    $ zsh
+    $ zsh    
+    $ curl -L git.io/antigen > antigen.zsh
+    $ source antigen.zsh
+    $ rm -rf ~/.zshrc
+    $ wget https://raw.githubusercontent.com/carl-eis/Ultimate.Setup/master/resources/.zshrc ~/.zshrc
+    $ source ~/.zshrc
 
-### 5. Install Ubuntu Mono for Powerline
+### 5. Install Powerline Fonts
 
-Ubuntu Mono is a nice linux-y console font, much better than the windows font. First download the font.
+Oh My Zsh uses funky symbols in your prompt. Most fonts don't have these, so you will need a patched font.
+My personal favourite is **Meslo LG S Regular for Powerline**.
 
-    $ git clone https://github.com/pdf/ubuntu-mono-powerline-ttf.git ~/.fonts/ubuntu-mono-powerline-ttf 
-    $ explorer ~/.fonts/ubuntu-mono-powerline-ttf
+    $ wget https://github.com/powerline/fonts/raw/master/Meslo%20Slashed/Meslo%20LG%20S%20Regular%20for%20Powerline.ttf ~/.fonts/meslo-powerline-ttf
+    $ explorer ~/.fonts/meslo-powerline-ttf
 
-Right click on the **Ubuntu Mono for Powerline** font and select install. Be careful not to accidentally install the **italic** or **bold** variants.
+Right click on the **Meslo LG S Regular for Powerline.ttf** font and select install. Be careful not to accidentally install the **italic** or **bold** variants.
 
-Now that the font is installed, you can set your font to **Ubuntu Mono for Powerline** in the ConEmu Settings.
+Now that the font is installed, you can set your font to **Meslo LG S Regular for Powerline** in the ConEmu Settings. You may have to restart ConEmu for the new font to show in the list.
 
 ### 5.1 Create a ZSH task
 
