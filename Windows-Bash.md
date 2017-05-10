@@ -12,7 +12,7 @@ Remember to select these specifically:
 
 
 
-### 2. Install [ConEmu](http://www.fosshub.com/ConEmu.html/ConEmuSetup.160612.exe)
+### 2. Install [ConEmu](https://www.fosshub.com/ConEmu.html/ConEmuSetup.170402.exe)
 Use CygWin as the default shell. We will change this later.
 
 ### 3. Package Management
