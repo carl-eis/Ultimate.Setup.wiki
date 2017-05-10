@@ -10,10 +10,22 @@ Remember to select these specifically:
 - Curl
 - Wget
 
+
+
 ### 2. Install [ConEmu](http://www.fosshub.com/ConEmu.html/ConEmuSetup.160612.exe)
 Use CygWin as the default shell. We will change this later.
 
-### 3. Install OhMyZsh
+### 3. Package Management
+Apt-Cyg is to windows as apt-get is to linux. apt-cyg will help you install command line tools and programs compiled specifically for cygwin. Don't understand? Just install it, you'll learn later.
+
+    $ wget https://raw.githubusercontent.com/transcode-open/apt-cyg/master/apt-cyg /usr/bin/
+
+Now test it out! This command will install the nano text editor
+
+    $ apt-cyg install nano
+    $ nano
+
+### 4. Install OhMyZsh
     
     $ curl -L http://install.ohmyz.sh | sh
 
@@ -21,7 +33,7 @@ You should be able to start zsh by typing
 
     $ zsh
 
-### 4. Install Ubuntu Mono for Powerline
+### 5. Install Ubuntu Mono for Powerline
 
 Ubuntu Mono is a nice linux-y console font, much better than the windows font. First download the font.
 
@@ -33,6 +45,7 @@ Right click on the **Ubuntu Mono for Powerline** font and select install. Be car
 Now that the font is installed, you can set your font to **Ubuntu Mono for Powerline** in the ConEmu Settings.
 
 ### 5.1 Create a ZSH task
+
 If all is well, you will be able to create a zsh task in conEmu settings. Open **Settings**. Under **Startup**, click **Tasks** and add a new task. Use **Bash::zsh** as the name of the task. In the commands window, paste the following text: 
 
     set CHERE_INVOKING=1 & %ConEmuDrive%\cygwin64\bin\zsh --login -i -new_console:C:"%ConEmuDrive%\cygwin64\Cygwin.ico"
@@ -40,6 +53,7 @@ If all is well, you will be able to create a zsh task in conEmu settings. Open *
 Next, click on **Startup**. You'll be able to set **zsh** as your default shell when you open conEmu. Hooray!
 
 ### 5.2 Change your ZSH theme
+
 The best and most widely used theme for ZSH is agnoster, but your default theme is robbyrussel. Have no fear!
 You will use **nano**, a command line text editor, to edit this config file and change your theme.
 
@@ -57,12 +71,3 @@ Please change the default editor to NANO. Please. Just do it.
 
     $ git config --global core.editor "nano"
 
-### 7. Package Management
-Apt-Cyg is to windows as apt-get is to linux. apt-cyg will help you install command line tools and programs compiled specifically for cygwin. Don't understand? Just install it, you'll learn later.
-
-    $ wget https://raw.githubusercontent.com/transcode-open/apt-cyg/master/apt-cyg /usr/bin/
-
-Now test it out! This command will install the nano text editor
-
-    $ apt-cyg install nano
-    $ nano
