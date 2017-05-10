@@ -14,7 +14,9 @@ Remember to select these specifically:
 ### 2. Install [ConEmu](https://www.fosshub.com/ConEmu.html/ConEmuSetup.170402.exe)
 Use CygWin as the default shell. We will change this later.
 
-### 3. Package Management
+-------
+
+# Package Management
 Apt-Cyg is to windows as apt-get is to linux. apt-cyg will help you install command line tools and programs compiled specifically for cygwin. Don't understand? Just install it, you'll learn later.
 
     $ wget https://raw.githubusercontent.com/transcode-open/apt-cyg/master/apt-cyg /usr/bin/
@@ -23,6 +25,10 @@ Now test it out! This command will install the nano text editor
 
     $ apt-cyg install nano
     $ nano
+
+------
+
+# Theming
 
 ### 4. Install Antigen
 
@@ -69,7 +75,11 @@ Press **Ctrl+X** and then **Enter**.
 
 Done!
 
-### 6. For your sanity
+----
+
+# More configuration
+
+### For your sanity
 Please change the default editor to NANO. Please. Just do it.
 
     $ git config --global core.editor "nano"
