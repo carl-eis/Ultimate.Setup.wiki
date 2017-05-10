@@ -80,8 +80,11 @@ Please change the default editor to NANO. Please. Just do it.
     $ nano ~/.zshrc
 
 Scroll down to the line where it shows your theme(use the arrow keys or PageUp and PageDown to scroll in nano.)
+
 Change your theme from robbyrussel to agnoster, or whatever theme suits your fancy.
+
 Press **Ctrl+O** and then **Enter**.
+
 Press **Ctrl+X** and then **Enter**.
 
 Done!
