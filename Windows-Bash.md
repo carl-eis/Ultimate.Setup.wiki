@@ -41,7 +41,7 @@ Antigen is a wrapper for OhMyZsh, a prompt theming tool. We will make your promp
     $ wget https://raw.githubusercontent.com/carl-eis/Ultimate.Setup/master/resources/.zshrc ~/.zshrc
     $ source ~/.zshrc
 
-> Note: If you get ANY errors, try `apt-cyg install git` first - this should install the cygwin version of git, then run these commands again. Remember to `apt-cyg uninstall git` when you are done with this setup guide, to revert to using the windows version of git.
+> Note: If you get ANY errors, try `apt-cyg install git` first - this should install the cygwin version of git, then run these commands again. Remember to `apt-cyg remove git` when you are done with this setup guide, to revert to using the windows version of git.
 
 ### 5.1 Install Powerline Fonts
 
