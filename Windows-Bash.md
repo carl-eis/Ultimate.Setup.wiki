@@ -41,7 +41,7 @@ Antigen is a wrapper for OhMyZsh, a prompt theming tool. We will make your promp
     $ wget https://raw.githubusercontent.com/carl-eis/Ultimate.Setup/master/resources/.zshrc ~/.zshrc
     $ source ~/.zshrc
 
-### 5. Install Powerline Fonts
+### 5.1 Install Powerline Fonts
 
 Oh My Zsh uses funky symbols in your prompt. Most fonts don't have these, so you will need a patched font.
 My personal favourite is **Meslo LG S Regular for Powerline**.
@@ -53,7 +53,7 @@ Right click on the **Meslo LG S Regular for Powerline.ttf** font and select inst
 
 Now that the font is installed, you can set your font to **Meslo LG S Regular for Powerline** in the ConEmu Settings. You may have to restart ConEmu for the new font to show in the list.
 
-### 5.1 Create a ZSH task
+### 5.2 Create a ZSH task
 
 If all is well, you will be able to create a zsh task in conEmu settings. Open **Settings**. Under **Startup**, click **Tasks** and add a new task. Use **Bash::zsh** as the name of the task. In the commands window, paste the following text: 
 
@@ -61,19 +61,6 @@ If all is well, you will be able to create a zsh task in conEmu settings. Open *
 
 Next, click on **Startup**. You'll be able to set **zsh** as your default shell when you open conEmu. Hooray!
 
-### 5.2 Change your ZSH theme
-
-The best and most widely used theme for ZSH is agnoster, but your default theme is robbyrussel. Have no fear!
-You will use **nano**, a command line text editor, to edit this config file and change your theme.
-
-    $ nano ~/.zshrc
-
-Scroll down to the line where it shows your theme(use the arrow keys or PageUp and PageDown to scroll in nano.)
-Change your theme from robbyrussel to agnoster.
-Press **Ctrl+O** and then **Enter**.
-Press **Ctrl+X** and then **Enter**.
-
-Done!
 
 ----
 
@@ -84,3 +71,17 @@ Please change the default editor to NANO. Please. Just do it.
 
     $ git config --global core.editor "nano"
 
+----
+
+### Tips - Using Nano
+
+**Nano** is a command line text editor which you can use to edit your config file and change your theme.
+
+    $ nano ~/.zshrc
+
+Scroll down to the line where it shows your theme(use the arrow keys or PageUp and PageDown to scroll in nano.)
+Change your theme from robbyrussel to agnoster, or whatever theme suits your fancy.
+Press **Ctrl+O** and then **Enter**.
+Press **Ctrl+X** and then **Enter**.
+
+Done!
