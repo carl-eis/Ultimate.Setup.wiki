@@ -1,4 +1,4 @@
-# Windows Bash Configuration
+# Setting up a nice terminal in windows
 We have everything set up on windows. Great! But let's make it look more like linux.
 
 ### 1. Install [CygWin](https://www.cygwin.com/setup-x86_64.exe)
