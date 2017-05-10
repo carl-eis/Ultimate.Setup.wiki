@@ -60,8 +60,7 @@ Please change the default editor to NANO. Please. Just do it.
 ### 7. Package Management
 Apt-Cyg is to windows as apt-get is to linux. apt-cyg will help you install command line tools and programs compiled specifically for cygwin. Don't understand? Just install it, you'll learn later.
 
-    $ curl -source rawgit.com/transcode-open/apt-cyg/master/apt-cyg > /bin/apt-cyg
-    $ install apt-cyg /bin
+    $ wget https://raw.githubusercontent.com/transcode-open/apt-cyg/master/apt-cyg /usr/bin/
 
 Now test it out! This command will install the nano text editor
 
