@@ -65,6 +65,8 @@ Next, click on **Startup**. You'll be able to set **zsh** as your default shell 
 
 ### 5.3 ConEmu Color Scheme
 
+> Warning! This step is for advanced users only. This may break your conemu installation - if it does, you will need to edit conEmu.xml and change the path of your cygwin for it to work again.
+
 I've made a personalised color scheme for you to use. You can install it by doing the following:
 
     $ cd $APPDATA
