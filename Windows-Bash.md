@@ -59,7 +59,7 @@ Now that the font is installed, you can set your font to **Meslo LG S Regular fo
 
 If all is well, you will be able to create a zsh task in conEmu settings. Open **Settings**. Under **Startup**, click **Tasks** and add a new task. Use **Bash::zsh** as the name of the task. In the commands window, paste the following text: 
 
-    set CHERE_INVOKING=1 & %ConEmuDrive%\cygwin64\bin\zsh --login -i -new_console:C:"%ConEmuDrive%\cygwin64\Cygwin.ico"
+    set CHERE_INVOKING=1 & %ConEmuDrive%\tools\cygwin\bin\zsh --login -i -new_console:C:"%ConEmuDrive%\tools\cygwin\Cygwin.ico"
 
 Next, click on **Startup**. You'll be able to set **zsh** as your default shell when you open conEmu. Hooray!
 
