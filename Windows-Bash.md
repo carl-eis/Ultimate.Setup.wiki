@@ -63,6 +63,16 @@ If all is well, you will be able to create a zsh task in conEmu settings. Open *
 
 Next, click on **Startup**. You'll be able to set **zsh** as your default shell when you open conEmu. Hooray!
 
+### 5.3 ConEmu Color Scheme
+
+I've made a personalised color scheme for you to use. You can install it by doing the following:
+
+    $ cd $APPDATA
+    $ rm -rf ConEmu.xml
+    $ wget -O ConEmu.xml https://git.io/v9XT9
+
+You will need to close and re-open ConEmu for this change to take effect.
+
 
 ----
 
