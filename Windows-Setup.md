@@ -43,7 +43,7 @@ Installing bower and yarn on windows is simple.
 
 That's it!
 
-========================
+---------------------
 
 ###  [5. Bonus - Install Chocolatey](Windows-Chocolatey)
 
