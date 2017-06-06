@@ -9,6 +9,7 @@ Make sure you have nodejs etc installed. Then, install **Cordova Version Manager
 Then, add cvm to your path:
 
 Linux / Cygwin users do `export PATH="$HOME/.cvm:$PATH"`
+
 Windows users add `c:\users\myaccount\.cvm;c:\users\myaccount\AppData\roaming\npm` to your path, ABOVE node_modules. Make sure you replace `myaccount` with your account name.
 
 ### Install Cordova
