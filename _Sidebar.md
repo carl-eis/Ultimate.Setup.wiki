@@ -20,6 +20,9 @@ Web Frameworks
 - [Ruby on Rails (Linux)](Ruby)
 - [Ruby on Rails (Windows)](https://phaseshiftllc.com/articles/2008/10/02/setting-up-rails-on-windows-with-cygwin.html)
 
+Mobile Frameworks
+- [Cordova Setup](Cordova-setup)
+
 Editors
 - [Atom Setup](Atom-Setup)
 - [Sublime Text 3](Sublime-Setup)
