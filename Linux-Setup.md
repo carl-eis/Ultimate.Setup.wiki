@@ -40,7 +40,7 @@ Then we upgrade all installed packages to the new versions in the list:
 #### 1.3 Install dependencies
 Now install the latest versions of a list of programs which other tools we use often depend on: 
     
-    $ sudo apt-get install g++ gcc make libc6-dev patch openssl ca-certificates libreadline6 libreadline6-dev curl zlib1g zlib1g-dev libssl-dev libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt1-dev autoconf libc6-dev libgdbm-dev libncurses5-dev automake libtool bison pkg-config libffi-dev libcurl3 php5-curl python-dev python-protobuf git zsh
+    $ sudo apt-get install g++ gcc make libc6-dev patch openssl ca-certificates libreadline6 libreadline6-dev curl zlib1g zlib1g-dev libssl-dev libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt1-dev autoconf libc6-dev libgdbm-dev libncurses5-dev automake libtool bison pkg-config libffi-dev libcurl3 python-dev python-protobuf git zsh
 (Here `sudo apt-get install` is the command and the rest is a list of programs to install.)
     
 ### 2. Install important programs
