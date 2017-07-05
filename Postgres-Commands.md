@@ -11,7 +11,7 @@ Postgres is an open-source relational database that is FREE TO USE.
 
 ## Useful Commands
 
-- **List users**: `psql -c '\du'`
+
 
 ## Useful Links
 - [Postgres Default Passwords](https://www.liquidweb.com/kb/what-is-the-default-password-for-postgresql/)
