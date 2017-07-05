@@ -6,8 +6,8 @@ Postgres is an open-source relational database that is FREE TO USE.
 
 ## Getting Started
 
-    $ sudo apt-get update
-    $ sudo apt-get install postgresql postgresql-contrib
+    sudo apt-get update
+    sudo apt-get install postgresql postgresql-contrib
 
 ## Useful Commands
 
