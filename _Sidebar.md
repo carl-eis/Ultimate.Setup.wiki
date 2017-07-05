@@ -40,3 +40,9 @@ Terminal Tasks
 - [Multitasking](Terminal-Multitasking)
 
 
+-----
+
+Linux Distributions
+- [Kubuntu Setup with KDE](Kubuntu-Setup)
+
+
