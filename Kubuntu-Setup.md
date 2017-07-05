@@ -6,5 +6,6 @@ KDE is a highly customizable desktop environment for linux powerusers. It takes 
 
 ### Keyboard shortcuts
 - Settings > Custom Shortcuts > konsole (CTRL+ALT+T)
+- System Settings > Desktop Behaviour > Present Windows (SUPER+TAB)
 
 ### Workspace settings
