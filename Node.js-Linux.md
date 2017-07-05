@@ -7,18 +7,7 @@ Setup the basics for a Node.js development environment for work using npm packag
     $ git clone https://github.com/creationix/nvm.git ~/.nvm
     $ source ~/.nvm/nvm.sh
 
-#### 4.2  Install `npm`   
-    $ sudo apt-get install npm
-    $ npm -v
-
-#### 4.3 Install `bower`   
-    $ sudo npm install -g bower
-
-#### 4.3.2 Link bower to nodejs
-    $ sudo ln -s /usr/bin/nodejs /usr/bin/node
-    $ bower -v
-
-### 5. Finally, install Node.js
+### 5. Install Node.js
 #### 5.1 Grab latest node.js version in terminal
     $ nvm install node
 #### 5.2 List all installed node.js versions 
@@ -30,3 +19,7 @@ Setup the basics for a Node.js development environment for work using npm packag
     $ nvm ls
     $ nvm use stable
     $ nvm install stable
+
+### Other packages to install
+
+    $ npm install -g bower yarn pm2 
