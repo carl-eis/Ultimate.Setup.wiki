@@ -23,9 +23,11 @@ Web Frameworks
 Mobile Frameworks
 - [Cordova Setup](Cordova-setup)
 
-
 Databases
 - [PostgreSQL](Postgres-Commands)
+
+Cool Tools
+- [RabbitMQ](Rabbit-MQ-Setup)
 
 Editors
 - [Atom Setup](Atom-Setup)
