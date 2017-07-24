@@ -14,3 +14,6 @@ Gnome Tweak Tool
 Chrome Gnome Shell Extensions
     $ sudo apt-get install chrome-gnome-shell
 ```
+
+### Configuration
+- [Switching Ubuntu Time Format](http://ubuntuhandbook.org/index.php/2015/12/time-date-format-ubuntu-panel/)
