@@ -1,6 +1,7 @@
 Linux
 - [Terminal Setup](Linux-Setup)
 - [Node.js](Node.js-Linux)
+- [Theming & Customization](Linux-Themes)
 
 Windows
 - [Essential Packages](Windows-Setup)
