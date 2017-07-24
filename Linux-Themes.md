@@ -4,7 +4,10 @@
 - [Windows 10 Icons - Github](https://github.com/B00merang-Project/Windows-10-Icons/)
 
 ### Must-have apps
-- Variety (Wallpaper changer)
-  `sudo apt install variety`
+```
+Variety - Wallpaper Slideshow & Downloader
+    $ sudo apt install variety -y
 
-- Test
+Gnome Tweak Tool
+    $ sudo apt install gnome-tweak-tool
+```
