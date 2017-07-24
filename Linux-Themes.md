@@ -10,4 +10,7 @@ Variety - Wallpaper Slideshow & Downloader
 
 Gnome Tweak Tool
     $ sudo apt install gnome-tweak-tool
+
+Chrome Gnome Shell Extensions
+    $ sudo apt-get install chrome-gnome-shell
 ```
