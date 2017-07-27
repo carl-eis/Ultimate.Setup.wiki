@@ -18,3 +18,9 @@ Chrome Gnome Shell Extensions
 
 ### Configuration
 - [Switching Ubuntu Time Format](http://ubuntuhandbook.org/index.php/2015/12/time-date-format-ubuntu-panel/)
+
+### Fonts
+- `sudo apt install ttf-mscorefonts-installer`
+- `sudo apt install cabextract`
+- `cd ~ && mkdir .fonts`
+- `wget -qO- http://plasmasturm.org/code/vistafonts-installer/vistafonts-installer | bash`
