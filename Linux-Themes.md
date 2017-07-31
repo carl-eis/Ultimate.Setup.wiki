@@ -24,3 +24,10 @@ Chrome Gnome Shell Extensions
 - `sudo apt install cabextract`
 - `cd ~ && mkdir .fonts`
 - `wget -qO- http://plasmasturm.org/code/vistafonts-installer/vistafonts-installer | bash`
+
+### [Creating custom launchers](https://askubuntu.com/questions/64222/how-can-i-create-launchers-on-my-desktop)
+- `sudo add-apt-repository ppa:diesch/testing`
+- `sudo apt update`
+- `sudo apt install arronax`
+- `arronax`
+
