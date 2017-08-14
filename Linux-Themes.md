@@ -31,3 +31,16 @@ Chrome Gnome Shell Extensions
 - `sudo apt install arronax`
 - `arronax`
 - [Guide & Further instructions](https://askubuntu.com/questions/64222/how-can-i-create-launchers-on-my-desktop)
+
+### ZSH Themes
+My favourite ZSH theme is now [bullet-train](https://github.com/caiogondim/bullet-train.zsh).
+Make sure you've installed nodeJS first, as this theme integrates with your node installation.
+
+    $ wget http://raw.github.com/caiogondim/bullet-train-oh-my-zsh-theme/master/bullet-train.zsh-theme $ZSH_CUSTOM/themes/
+
+Then change your theme in `~/.zshrc` to `bullet-train`.
+
+    $ nano ~/.zshrc
+    $ source ~/.zshrc
+
+Done!
