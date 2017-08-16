@@ -59,3 +59,10 @@ EndSection
 ```
 
 Copy this and make a file at `/usr/share/X11/xorg.conf.d/50-mouse-acceleration.conf` with this content.
+
+#### If this does not work, then try these:
+    $ xinput list
+    $ xinput list-props <id>
+    $ xinput set-prop 'Microsoft Microsoft 3-Button Mouse with IntelliEye(TM)' 'Device Accel Profile' -1
+    $ xinput set-prop 'Microsoft Microsoft 3-Button Mouse with IntelliEye(TM)' 'Device Accel Constant Deceleration' 2
+
