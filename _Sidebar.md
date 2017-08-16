@@ -2,6 +2,7 @@ Linux
 - [Terminal Setup](Linux-Setup)
 - [Node.js](Node.js-Linux)
 - [Theming & Customization](Linux-Themes)
+- [Hacks & Fixes](Linux-Fixes)
 
 Windows
 - [Essential Packages](Windows-Setup)
