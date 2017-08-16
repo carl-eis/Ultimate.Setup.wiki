@@ -66,3 +66,4 @@ Copy this and make a file at `/usr/share/X11/xorg.conf.d/50-mouse-acceleration.c
     $ xinput set-prop 'Microsoft Microsoft 3-Button Mouse with IntelliEye(TM)' 'Device Accel Profile' -1
     $ xinput set-prop 'Microsoft Microsoft 3-Button Mouse with IntelliEye(TM)' 'Device Accel Constant Deceleration' 2
 
+More info [can be found here.](https://askubuntu.com/questions/698961/disable-mouse-acceleration-in-ubuntu-15-10)
