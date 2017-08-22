@@ -42,3 +42,7 @@ Then change your theme in `~/.zshrc` to `bullet-train`.
     $ source ~/.zshrc
 
 Done!
+
+
+### Gnome Shell Tweaks 
+- [Wifi Refresh Button](https://extensions.gnome.org/extension/905/refresh-wifi-connections/)
