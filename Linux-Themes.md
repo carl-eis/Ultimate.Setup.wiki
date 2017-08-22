@@ -45,4 +45,5 @@ Done!
 
 
 ### Gnome Shell Tweaks 
+- First, `sudo apt install chrome-gnome-shell` << you will need this if you use chrome.
 - [Wifi Refresh Button](https://extensions.gnome.org/extension/905/refresh-wifi-connections/)
