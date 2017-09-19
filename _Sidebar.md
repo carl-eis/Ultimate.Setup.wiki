@@ -30,6 +30,7 @@ Databases
 
 Cool Tools
 - [RabbitMQ](Rabbit-MQ-Setup)
+- [Certbot SSL](Certbot-Setup)
 
 Editors
 - [Atom Setup](Atom-Setup)
