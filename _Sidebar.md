@@ -3,6 +3,7 @@ Linux
 - [Node.js](Node.js-Linux)
 - [Theming & Customization](Linux-Themes)
 - [Hacks & Fixes](Linux-Fixes)
+- [Useful Packages](Useful-Programs)
 
 Windows
 - [Essential Packages](Windows-Setup)
