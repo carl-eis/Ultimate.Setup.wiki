@@ -36,6 +36,7 @@ Cool Tools
 Editors
 - [Atom Setup](Atom-Setup)
 - [Sublime Text 3](Sublime-Setup)
+- [IntelliJ Setup](Intellij-setup)
 
 Troubleshooting
 - [Node.js (linux)](Node-Troubleshooting)
