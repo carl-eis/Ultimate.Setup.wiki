@@ -1,3 +1,5 @@
+It's often a struggle to get mac to see the correct version of java once you've installed multiple versions. Ease the pain by following these instructions: 
+
 First run `/usr/libexec/java_home -V` which will output something like the following:
 
 ```Matching Java Virtual Machines (3):
