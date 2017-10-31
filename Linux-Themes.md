@@ -33,6 +33,7 @@ Chrome Gnome Shell Extensions
 ### ZSH Themes
 My favourite ZSH theme is now [bullet-train](https://github.com/caiogondim/bullet-train.zsh).
 Make sure you've installed nodeJS first, as this theme integrates with your node installation.
+
     $ cd $ZSH_CUSTOM 
     $ mkdir themes && cd themes
     $ wget http://raw.github.com/caiogondim/bullet-train-oh-my-zsh-theme/master/bullet-train.zsh-theme
