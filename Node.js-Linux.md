@@ -3,7 +3,17 @@
 Setup the basics for a Node.js development environment for work using npm packages, Meteor, Express.js, Harp.js and other Node based tools.
 
 #### 4.1  Install `nvm`
+
+If you are using Bash,
+
     $ curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.31.0/install.sh | bash
+
+If you are using Zsh (PLEASE use it!)
+
+    $ curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.31.0/install.sh | zsh
+
+Alternatively, install it manually:
+
     $ git clone https://github.com/creationix/nvm.git ~/.nvm
     $ source ~/.nvm/nvm.sh
 
