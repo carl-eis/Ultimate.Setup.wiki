@@ -41,6 +41,7 @@ Make sure you've installed nodeJS first, as this theme integrates with your node
 Then change your theme in `~/.zshrc` to `bullet-train`.
 
     $ nano ~/.zshrc
+    (Change theme from robbyrussell to bullet-train)
     $ source ~/.zshrc
 
 Done!
