@@ -28,8 +28,8 @@ Before you install node.js, you'll want to install the windows version of Node V
 
 After installing, **close git bash** and **open it again** to refresh it. After opening again, type
 
-    $ nvm install 7.10.0
-    $ nvm use 7.10.0
+    $ nvm install 8.9.1
+    $ nvm use 8.9.1
 
 > Note: If these commands do not work, you may need to restart your PC for nvm to be detected.
 
