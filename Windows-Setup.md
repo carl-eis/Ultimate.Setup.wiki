@@ -33,7 +33,7 @@ After installing, **close git bash** and **open it again** to refresh it. After 
 
 > Note: If these commands do not work, you may need to restart your PC for nvm to be detected.
 
-Version 7.10.0 is the latest version at the time this guide was written. Hooray! You now have node!
+Version 8.9.1 is the latest version at the time this guide was written. Hooray! You now have node!
 
 ### 4. Bower, Yarn
 Installing bower and yarn on windows is simple. 
