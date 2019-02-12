@@ -1,35 +1,47 @@
-### 4. Setup Node Environment
 
-Setup the basics for a Node.js development environment for work using npm packages, Meteor, Express.js, Harp.js and other Node based tools.
+# Setup Node Environment
 
-#### 4.1  Install `nvm`
+Setup the basics for a Node.js development environment.
 
-If you are using Bash,
+## Install Node Version Manager
 
-    $ curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.31.0/install.sh | bash
+Node version manager keeps your node environments contained, and allows you to switch between multiple different versions of NodeJS on demand.
 
-If you are using Zsh (PLEASE use it!)
+#### If you are using Bash,
 
-    $ curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.31.0/install.sh | zsh
+    $ curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.34.0/install.sh | bash
+
+#### If you are using zsh ([highly recommended!](https://ohmyz.sh/))
+
+    $ curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.34.0/install.sh | zsh
 
 Alternatively, install it manually:
 
     $ git clone https://github.com/creationix/nvm.git ~/.nvm
     $ source ~/.nvm/nvm.sh
 
-### 5. Install Node.js
-#### 5.1 Grab latest node.js version in terminal
-    $ nvm install node
-#### 5.2 List all installed node.js versions 
+## Install Node.js
+#### Grab latest node.js version in terminal
+
+    $ nvm install v10.15.1
+    
+#### List all installed node.js versions 
+
     $ nvm ls
-#### 5.3 Select the latest version of node for use
-    $ nvm use v6.0.0
-    (or whichever version it is you desire)
-#### 5.4 Troubleshooting node install
+    
+#### Select the latest version of node for use
+
+    $ nvm use v10.15.1
+
+#### Alias the latest version of node as your default
+
+	$ nvm alias default v10.15.1
+    
+## Troubleshooting 
+
+If something goes wrong, run these commands
+
     $ nvm ls
     $ nvm use stable
     $ nvm install stable
 
-### Other packages to install
-
-    $ npm install -g bower yarn pm2 
