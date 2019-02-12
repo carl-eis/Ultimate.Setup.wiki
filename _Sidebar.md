@@ -33,6 +33,7 @@ Databases
 Cool Tools
 - [RabbitMQ](Rabbit-MQ-Setup)
 - [Certbot SSL](Certbot-Setup)
+- [Chrome Remote Debugging](Chrome-Remote-Debugging)
 
 Editors
 - [Atom Setup](Atom-Setup)
