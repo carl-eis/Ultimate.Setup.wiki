@@ -43,9 +43,19 @@ Run the following:
     $ DISM /Online /Cleanup-image /StartComponentCleanup
     $ DISM /Online /Cleanup-image /RestoreHealth
 
-If DISM runs correctly, it should take around 20 minutes to complete and show no errors.
+#### Notes on the above 
 
-If DISM fails immediately, you could have drive corruption. If this is the case, try running CHKDSK after a reboot (more on this below.)
+The instructions outlined above to use DISM will repair any issues with the local hidden image, but they won't fix any problems with the actual installation of Windows 10. 
+
+However, now that you have a healthy image, you can use it with the System File Checker to repair common issues preventing your device from running correctly.
+
+#### Expected Results
+
+- If DISM runs correctly, it should take around 20 minutes to complete and show no errors.
+
+- If DISM gets stuck, you may need to reboot and try again, perhaps using the offline recovery and pointing DISM at a fresh Windows 10 ISO to use.
+
+- If DISM fails immediately, you could have drive corruption. If this is the case, try running CHKDSK after a reboot (more on this below.)
 
 ----
 
@@ -65,9 +75,6 @@ If any of the windows repair tools fail, their logs will be available here and w
 - [How to fix a failed SFC SCANNOW](https://www.partitionwizard.com/partitionmagic/sfc-scannow-not-working.html)
 
 ----
-
-
-
 
 ## What we tried
 
@@ -119,6 +126,43 @@ This command completed successfully. Progress!
 Let's try DISM:
 
     $ DISM /Online /Cleanup-image /RestoreHealth
+
+Dism seems to run, however it ended up getting stuck at the 22 minute mark, 83.9%.
+
+We then get the following error:
+
+```
+DISM Failed. No operation was performed.
+For more information, review the log file.
+
+The DISM log file can be found at C:WINDOWS\Logs\DISM\dism.log
+```
+
+Not so great!
+
+So let's try something else.
+
+#### Running DISM from an ISO Image
+
+- Read: [How to point DISM at an ISO image](https://www.windowscentral.com/how-use-dism-command-line-utility-repair-windows-10-image)
+
+We then downloaded the latest Windows 10 ISO using the Windows Installation Media creation tool.
+
+You can run DISM while pointing at the ISO. Since we mounted the ISO on drive `G:`, we run the following command:
+
+```
+Dism /Online /Cleanup-Image /RestoreHealth /Source:wim:G:\sources\install.wim:1 /limitaccess
+```
+
+Looks promising. DISM is working a lot faster than before...
+
+Nope, didn't work. 
+Our windows installation media is newer and uses an ESD file. 
+Let's try that again.
+
+```
+Dism /Online /Cleanup-Image /RestoreHealth /Source:wim:G:\sources\install.esd
+```
 
 ## Other Issues
 
