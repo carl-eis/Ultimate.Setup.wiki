@@ -34,6 +34,10 @@ If it fails, you have bigger problems.
 
 ### Using DISM
 
+If a Windows image becomes unserviceable, you can use the Deployment Imaging and Servicing Management (DISM) tool to update the files and correct the problem.
+
+For example, you would use DISM to fix Windows component store corruption when a sfc /scannow command is unable to repair corrupted or modified system files because the component store (source) is corrupted. SFC should be able to repair the files afterwards.
+
 Run the following: 
 
     $ DISM /Online /Cleanup-image /StartComponentCleanup
