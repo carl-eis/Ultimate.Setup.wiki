@@ -42,6 +42,7 @@ Editors
 
 Troubleshooting
 - [Node.js (linux)](Node-Troubleshooting)
+- [Fixing a broken windows installation](Windows-Repair)
 
 -----
 
