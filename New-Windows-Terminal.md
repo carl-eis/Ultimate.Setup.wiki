@@ -1,8 +1,8 @@
-# Installing Windows Terminal
+## Installing Windows Terminal
 
 Placeholder
 
-# Configuration
+## Configuration
 
 - [Adding Git Bash](https://stackoverflow.com/questions/56839307/adding-git-bash-to-the-new-windows-terminal)
 - [Profile Settings](https://docs.microsoft.com/en-us/windows/terminal/customize-settings/profile-settings)
