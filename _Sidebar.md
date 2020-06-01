@@ -34,6 +34,7 @@ Cool Tools
 - [RabbitMQ](Rabbit-MQ-Setup)
 - [Certbot SSL](Certbot-Setup)
 - [Chrome Remote Debugging](Chrome-Remote-Debugging)
+- [New Windows Terminal](New-Windows-Terminal)
 
 Editors
 - [Atom Setup](Atom-Setup)
