@@ -4,6 +4,7 @@ Linux
 - [Theming & Customization](Linux-Themes)
 - [Hacks & Fixes](Linux-Fixes)
 - [Useful Packages](Useful-Programs)
+- [SSH Setup](SSH-Setup)
 
 Windows
 - [Essential Packages](Windows-Setup)
